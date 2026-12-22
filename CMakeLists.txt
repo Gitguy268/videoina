@@ -31,8 +31,7 @@ qt_add_executable(videoina WIN32 MACOSX_BUNDLE src/main.cpp src/mpvitem.cpp src/
 
 qt_add_qml_module(videoina
     URI Videoina
-    QML_FILES qml/Main.qml qml/Glass.qml qml/ControlBar.qml qml/Playlist.qml qml/Icon.qml
-    RESOURCE_PREFIX /)
+    QML_FILES qml/Main.qml qml/Glass.qml qml/ControlBar.qml qml/Playlist.qml qml/Icon.qml)
 
 # IINA key bindings, read by MpvItem from :/input.conf.
 qt_add_resources(videoina "config" PREFIX "/" BASE config FILES config/input.conf)
