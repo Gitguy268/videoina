@@ -20,7 +20,7 @@ IINA (https://github.com/iina/iina), GPL-3.0
 mpv / libmpv (https://mpv.io), GPL-2.0-or-later / LGPL-2.1-or-later
   Videoina links against libmpv. Release builds bundle it: on Windows the
   shinchiro build (https://github.com/shinchiro/mpv-winbuild-cmake,
-  mpv commit a2cd83c56d), on Linux Ubuntu 22.04's libmpv package, along with
+  mpv commit 55d3feb45c), on Linux Ubuntu 22.04's libmpv package, along with
   the FFmpeg and other libraries it depends on. Their source code is available
   from those projects.
 

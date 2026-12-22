@@ -11,10 +11,10 @@ permissions:
 
 env:
   QT_VERSION: 6.8.3
-  # Windows libmpv (shinchiro build), mirrored as a Videoina release asset because
-  # upstream deletes its daily builds after about a month.
-  MPV_DEV_URL: https://github.com/Gitguy268/videoina/releases/download/deps/mpv-dev-x86_64-20261016-git-a2cd83c56d.7z
-  MPV_DEV_SHA256: 0142058a8d20930f1c086d0c16a593f9e27a8b3fe9d1f4bb3b2ee4a2d5ec994b
+  # Windows libmpv (shinchiro build), from SourceForge because it keeps old builds;
+  # the GitHub releases of the same build disappear after about a month.
+  MPV_DEV_URL: https://downloads.sourceforge.net/project/mpv-player-windows/libmpv/mpv-dev-x86_64-20261108-git-55d3feb45c.7z
+  MPV_DEV_SHA256: 7c147cb7ceaba717414e782ef4398de728f679db6e86daaa8aeb175670cb7994
 
 jobs:
   linux:
@@ -79,7 +79,7 @@ jobs:
           cache: true
       - name: libmpv
         run: |
-          Invoke-WebRequest $env:MPV_DEV_URL -OutFile mpv-dev.7z
+          curl.exe -fsSL --retry 3 -o mpv-dev.7z $env:MPV_DEV_URL
           if ((Get-FileHash mpv-dev.7z -Algorithm SHA256).Hash -ne $env:MPV_DEV_SHA256) { throw "libmpv checksum mismatch" }
           7z x mpv-dev.7z -ompv
           # The archive only has a MinGW import lib; build an MSVC one from the DLL's exports.
