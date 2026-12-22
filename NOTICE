@@ -24,6 +24,10 @@ mpv / libmpv (https://mpv.io), GPL-2.0-or-later / LGPL-2.1-or-later
   the FFmpeg and other libraries it depends on. Their source code is available
   from those projects.
 
+Vulkan loader (https://github.com/KhronosGroup/Vulkan-Loader), Apache-2.0
+  The Windows build includes vulkan-1.dll 1.4.370.0 from LunarG, unmodified,
+  because libmpv needs it. Its licence text is in VulkanRT-License.txt.
+
 Qt 6 (https://www.qt.io), LGPL-3.0
   Release builds bundle the Qt libraries unmodified, as shared libraries.
   Source: https://download.qt.io/official_releases/qt/
