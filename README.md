@@ -18,11 +18,8 @@
 
 Videoina is a separate project. It is not affiliated with IINA or Apple, and it shares no code with IINA apart from its key-binding file (see [NOTICE](NOTICE)).
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/videoina](https://gitguy268.github.io/videoina/) · [videoina.vercel.app](https://videoina.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install** CMake 3.21+, Ninja, Qt 6.5+ and libmpv. On Debian and Ubuntu:
@@ -52,7 +49,6 @@ Videoina is a separate project. It is not affiliated with IINA or Apple, and it 
    ```sh
    ./build/videoina video.mkv
    ```
-<!-- run-steps:end -->
 
 ## Download
 
